@@ -17,3 +17,6 @@ Format: 1080x1920, 30 fps, 15 bis 35 Sekunden, H.264 + AAC, unter 50 MB, Sprache
 
 ## Ablage
 `videos/JJJJ-MM-TT-HHMM-thema.mp4`, danach Zeile in `THEMEN.md`.
+
+## Trends
+Vor jeder Themenwahl die neuesten Einträge in `TRENDS.md` lesen und dann selbst aktuell nachsehen. Trends, die in zwei Prüfungen hintereinander steigen, haben Vorrang.
