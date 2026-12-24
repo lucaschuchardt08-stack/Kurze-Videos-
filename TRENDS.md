@@ -2,6 +2,17 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2026-12-24, 11:45 Uhr
+
+**Trends**
+1. **Supermond an Heiligabend** (steigend, nur heute): größter Vollmond seit fast 9 Jahren, viele deutsche Medien berichten; auch in US-Suchtrends. Für 18 Uhr genutzt. [infranken](https://www.infranken.de/ratgeber/supermond-an-heiligabend-2026-vollmond-ursiden-mondaufgang-bayern-art-6413532)
+2. **"Passt A in B?" im echten Maßstab** (neu seit 1.12., Quelle zählt es zu den steigenden Formaten). Für 18 Uhr genutzt. [ppl.studio](https://ppl.studio/viral-formats)
+3. **Weihnachtsmann-Formate** (enden heute oder morgen). Für 16 Uhr genutzt. [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends)
+4. **Vorher/Nachher, gleicher Bildausschnitt, ein harter Schnitt** (stabil). Für 19 Uhr genutzt. [New Engen](https://newengen.com/insights/new-years-tiktok-instagram-trends/)
+5. **Aufbau-Cartoon: billig anfangen, Problem, Lösung, Ausbau** (neu seit 17.12.). [ppl.studio](https://ppl.studio/viral-formats)
+6. **"Boom Clap" mit Konfetti auf den Takt** (steigend, +62 %), passt als Bildidee zu Silvester. [Trendseite, 23.12.](https://maketrendai.com/tiktok-trends/2026-12-23)
+7. **"Huss huss"** (fallend, -84 %), nicht mehr aufspringen. [Trendseite, 23.12.](https://maketrendai.com/tiktok-trends/2026-12-23)
+
 ## 2026-12-23, 23:45 Uhr
 
 Erste Prüfung mit Eintrag, daher gibt es noch keinen eigenen Vergleichswert. Die Richtung stammt aus den Wochenzahlen der Quellen; "offen" heißt: Quelle nennt keine Richtung. Die Quellen messen überwiegend international, nur die Hashtags in Punkt 7 sind aus Deutschland.
