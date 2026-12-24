@@ -2,6 +2,25 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2026-12-24, 23:45 Uhr
+
+Die Richtung vergleicht mit den Prüfungen davor; "neu" heißt: bei uns zum ersten Mal notiert. Chatfuel hat seit dem 22.12. keine neuen Zahlen (nächster Stand am 29.12.). Nur Punkt 1 misst Deutschland. Für YouTube Shorts fand sich keine Quelle mit frischem Datum aus dieser Woche.
+
+**Trends**
+1. **Jahresrückblick 2026** (steigend): #2026recap steht jetzt mit 11,8 Mio. Aufrufen in 7 Tagen in der deutschen Hashtag-Liste, #ferien mit 13,2 Mio. unverändert. [Ignix, 24.12.](https://ignix.social/de/trends/tiktok)
+2. **Konfetti auf den Takt ("Boom Clap")** (steigend, aber langsamer): 73 Creator in 7 Tagen, +18 % zur Vorwoche; am Vormittag nannte eine andere Quelle noch +62 %. Passt zu Silvester. [Virlo, 24.12.](https://virlo.ai/trends)
+3. **"Welche Sprachen sprichst du?"** (steigend, neu): Frage im Bild, dann Clips mit erfundenen Sprachen und Sprachniveau; rund 15.000 Reels nach 13.000 in der Vorwoche. [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends)
+4. **Erfolgstorte 2026** (neu, laut Quelle zurückgekehrt): Eine Torte, pro Kerze ein Erfolg des Jahres. [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends)
+5. **"Das lassen wir 2026 zurück"** (stabil, keine neuen Zahlen): 3 bis 5 Gewohnheiten, am Ende ein Witz oder eine Frage; bei uns noch nicht umgesetzt. [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends)
+6. **Leuchteffekt "Einhorn-Zahnpasta"** (steigend, neu): Lippensynchron mit leuchtendem Mund, 145 Creator in 7 Tagen, +120 %. Braucht ein echtes Gesicht, passt für uns also kaum. [Virlo, 24.12.](https://virlo.ai/trends)
+7. **"I'm With You" in Zeitlupe** (fallend): Nur noch 93 Creator in 7 Tagen, -45 %. [Virlo, 24.12.](https://virlo.ai/trends)
+8. **Weihnachtsmann- und Wichtelformate** (fallend): Laut Quelle mit Weihnachten vorbei, ab jetzt auf Silvester umstellen. [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends)
+
+**Videoideen für morgen (1. Weihnachtstag, 25.12.)**
+1. **"Noch genau 540.000 Sekunden bis 2027"**: Zählervideo, das nur um 18:00 Uhr exakt stimmt (150 Stunden bis Mitternacht an Silvester). Dazu gezeichnete Vergleiche: etwa 630.000 Herzschläge bei 70 pro Minute und rund 97 Erdumrundungen der Raumstation bei etwa 93 Minuten je Runde. Ende: Konfetti auf den Takt und "Was machst du mit deinen?" Umlaufzeit vor dem Bau nachprüfen. (Trends 1 und 2)
+2. **"Welche Weihnachtssprachen sprichst du?"**: Sprachkarten mit Niveau-Balken. Omisch, fließend: "Du hast ja gar nichts gegessen." Onkelisch, Grundkenntnisse: "Früher war mehr Schnee." Geschenkisch, Muttersprache: "Das wäre doch nicht nötig gewesen." Frage: "Welche fehlt?" (Trend 3)
+3. **"Die Torte der winzigen Erfolge 2026"**: Gezeichnete Torte, pro Kerze ein Mini-Erfolg: einmal pünktlich gewesen, Passwort beim ersten Versuch gewusst, eine Pflanze lebt noch. Am Ende pustet ein Windstoß alle Kerzen aus: "Welche Kerze gehört dir?" (Trend 4)
+
 ## 2026-12-24, 11:45 Uhr
 
 **Trends**
