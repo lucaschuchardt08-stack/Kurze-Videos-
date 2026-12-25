@@ -8,3 +8,4 @@
 | 2026-12-24 | 19:00 | Heiligabend: 16 Uhr vs. 22 Uhr | Gezeichnetes Wohnzimmer, vorher/nachher | vom Nutzer selbst hochgeladen, online seit 21:12 |
 | 2026-12-25 | 08:00 | Für diese Erfolge 2026 gab es nie eine Torte | Drehende Torte, pro Kerze ein Mini-Erfolg | QcGgw1B6y9c |
 | 2026-12-25 | 12:00 | Welche Weihnachtssprache sprichst du? | Gezeichnete Familie mit Sprachniveau und Übersetzung | iocVI5aukd0 |
+| 2026-12-25 | 08:40 | Mit Lichtgeschwindigkeit bis zum Rand des Sonnensystems | Langes Video (7:14, Querformat) mit Erzähler, auf Wunsch des Nutzers | erhlKDZlreE |
