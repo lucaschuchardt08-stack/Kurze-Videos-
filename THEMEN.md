@@ -9,3 +9,7 @@
 | 2026-12-25 | 08:00 | Für diese Erfolge 2026 gab es nie eine Torte | Drehende Torte, pro Kerze ein Mini-Erfolg | QcGgw1B6y9c |
 | 2026-12-25 | 12:00 | Welche Weihnachtssprache sprichst du? | Gezeichnete Familie mit Sprachniveau und Übersetzung | iocVI5aukd0 |
 | 2026-12-25 | 08:40 | Mit Lichtgeschwindigkeit bis zum Rand des Sonnensystems | Langes Video (7:14, Querformat) mit Erzähler, auf Wunsch des Nutzers | erhlKDZlreE |
+
+| 2026-12-25 | 16:00 | Das lassen wir 2026 zurück (Nr. 6 tut weh) | Karton mit Gesicht frisst Angewohnheiten und spuckt Kabel aus | OHlRKX00vZE |
+| 2026-12-25 | 18:00 | Heute um 18 Uhr: noch genau 540.000 Sekunden bis 2027 | Konfetti-Sanduhr mit Zähler und Vergleichen | RUwCPVD_RrA |
+| 2026-12-25 | 19:00 | Dein 2026 in 12 Handyfotos (ehrliche Version) | Sofortbilder, ein Foto pro Monat | FmcQrhoUbNM |
