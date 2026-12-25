@@ -2,6 +2,27 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2026-12-25, 23:45 Uhr
+
+Die Richtung vergleicht mit den Prüfungen davor; "neu" heißt: bei uns zum ersten Mal notiert. Virlo und Ignix lieferten dieselben Zahlen wie am Mittag (Virlo-Stand vom Morgen), dort ist also keine Bewegung seit 11:45 Uhr messbar. Punkte 2 und 3 stammen erstmals aus einer Tagesliste für YouTube Shorts, gemessen weltweit. Deutschland misst nur Ignix in Punkt 1.
+
+**Trends**
+1. **Jahresrückblick 2026** (stabil auf hohem Stand): #2026recap weltweit weiter +261 %, dazu #theyearontiktok mit +258 %; in Deutschland unverändert 11,8 Mio. Aufrufe in 7 Tagen. Bei uns schon zweimal umgesetzt. [Tokchart, 25.12.](https://tokchart.com/tiktok-trending-hashtags), [Ignix, 25.12.](https://ignix.social/de/trends/tiktok)
+2. **Verrückte Bauprojekte** (steigend; verwandt mit dem Aufbau-Cartoon vom 24.12.): Der stärkste Short des Tages setzt 80 Gärten auf ein Parkhaus, 25,7 Mio. Aufrufe, davon 18 Mio. an einem Tag; ein zweiter Short mit demselben Motiv steht auf Platz 7. [Shortstrends, 25.12.](https://shortstrends.com/)
+3. **Mond und Weltall** (stark, dürfte nach dem Supermond aber schnell nachlassen): #supermoon ist der führende Hashtag der Shorts-Tagesliste. [Shortstrends, 25.12.](https://shortstrends.com/)
+4. **"Was wünschst du dir für 2027?"** (stabil): Frage im Bild, dann ein Schnitt auf den Takt zum Wunschleben; unverändert 195 Creator in 7 Tagen. [Virlo, 25.12.](https://virlo.ai/trends)
+5. **"Lalala Pipipi"** (steigend, neu): Ein einzelnes Foto wird zu übertriebenen Posen im Takt animiert; +8.300 % von sehr kleinem Stand, 84 Creator. [Virlo, 25.12.](https://virlo.ai/trends)
+6. **Gesagt gegen gedacht** (neu, Quelle nennt keine Zahlen): Erst der höfliche Satz, dann der echte Gedanke. [Ramdam, 22.12.](https://www.ramd.am/blog/trends-tiktok)
+7. **Diaschau, bei der pro Wort das Bild wechselt** (stabil): Unverändert 119 Creator in 7 Tagen, +2.280 % zur Vorwoche. [Virlo, 25.12.](https://virlo.ai/trends)
+8. **Verwandlung "Do you recognize me"** (fallend, neu notiert): Nur noch 93 Creator, -73 %; nicht mehr aufspringen. [Virlo, 25.12.](https://virlo.ai/trends)
+
+**Nebenbei:** In der Shorts-Tagesliste sind Videos von 1 bis 2 Minuten am häufigsten (25 von 50).
+
+**Videoideen für morgen (2. Weihnachtstag, 26.12.)**
+1. **"Du fliegst bis Silvester noch 13,7 Millionen Kilometer"**: Eine Couch mit gezeichneter Person rast mit der Erde um die Sonne, der Kilometerzähler läuft mit. Rechnung ab 18:00 Uhr: 126 Stunden bis Mitternacht an Silvester mal rund 30,3 km pro Sekunde, das sind etwa 36 Strecken von der Erde zum Mond. Ende: "Und du sagst, du kommst nicht raus." Bahngeschwindigkeit vor dem Bau nachprüfen, bei anderer Uhrzeit neu rechnen. (Trend 3)
+2. **"Wir bauen ein Hochhaus aus Weihnachtsresten"**: Aufbau-Cartoon Stockwerk für Stockwerk: Kartons als Keller, Geschenkpapier als Tapete, Lichterkette als Aufzug, Plätzchendose als Dachpool. Problem: Die Katze springt drauf. Frage: "Was kommt in den nächsten Stock?" (Trend 2)
+3. **"Was deine Geräte heute wirklich denken"**: Gezeichnete Geräte mit höflichem Ton und Gedankenblase. Kühlschrank: "Piep." Gedanke: "Zum neunten Mal. Es ist immer noch Kartoffelsalat." Staubsauger: "Brumm." Gedanke: "Tannennadeln. Bis Ostern." Frage: "Was denkt dein Handy?" (Trend 6)
+
 ## 2026-12-25, 11:45 Uhr
 
 **Trends**
