@@ -2,6 +2,18 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2026-12-25, 11:45 Uhr
+
+**Trends**
+1. **Jahresrückblick 2026** (steigend, dritte Prüfung in Folge): #2026recap weltweit +261 %, in Deutschland 11,8 Mio. Aufrufe in 7 Tagen. Für 19 Uhr genutzt. [Tokchart, 25.12.](https://tokchart.com/tiktok-trending-hashtags), [Ignix, 25.12.](https://ignix.social/de/trends/tiktok)
+2. **Das Jahr als Fotoraster** (neu bei uns): Fotos fliegen in zwölf Monatsfelder. Für 19 Uhr genutzt. [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends)
+3. **"Das lassen wir 2026 zurück"** (stabil, keine neuen Zahlen): Für 16 Uhr genutzt. [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends)
+4. **"Was wünschst du dir für 2027?"** (neu): 195 Creator in 7 Tagen, Countdown-Stimmung vor Silvester. Für 18 Uhr aufgegriffen. [Virlo, 25.12.](https://virlo.ai/trends)
+5. **Silvester-Übergang, vorher/nachher** (zeitkritisch bis 31.12.). [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends)
+6. **Diaschau, bei der pro Wort das Bild wechselt** (steigend, +2.280 % von kleinem Stand). [Virlo, 25.12.](https://virlo.ai/trends)
+7. **Leuchteffekt "Einhorn-Zahnpasta"** (kaum noch steigend, +9 %). [Virlo, 25.12.](https://virlo.ai/trends)
+8. **"I'm With You" in Zeitlupe** (fallend, -48 %). [Virlo, 25.12.](https://virlo.ai/trends)
+
 ## 2026-12-24, 23:45 Uhr
 
 Die Richtung vergleicht mit den Prüfungen davor; "neu" heißt: bei uns zum ersten Mal notiert. Chatfuel hat seit dem 22.12. keine neuen Zahlen (nächster Stand am 29.12.). Nur Punkt 1 misst Deutschland. Für YouTube Shorts fand sich keine Quelle mit frischem Datum aus dieser Woche.
