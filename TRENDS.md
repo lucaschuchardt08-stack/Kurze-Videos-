@@ -2,6 +2,19 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2026-12-26, 11:45 Uhr
+
+Deutschland misst nur Ignix (Punkt 3). Die Shorts-Tagesliste zeigt kein genaues Datum ("vor 16 Stunden aktualisiert", abgerufen in der Nacht zum 26.12.).
+
+**Trends**
+1. **Verrückte Bauprojekte** (stabil auf hohem Stand, zweite Prüfung): 80 Gärten auf einem Parkhaus, 25,7 Mio. Aufrufe und Platz 1; zweite Fassung mit 10,3 Mio. auf Platz 7. Für 16 Uhr mit dem Aufbau-Cartoon verbunden. [Shortstrends](https://shortstrends.com/), [ppl.studio](https://ppl.studio/viral-formats)
+2. **Mond und Weltall** (stark): #supermoon, #astronomy und #space unter den Top-Hashtags der Shorts; dazu 12 Videos über einen Raketenstart mit doppelter Landung. Für 20 Uhr genutzt. [Shortstrends](https://shortstrends.com/), [Yotrends, 25.12.](https://yotrends.ai/en/tiktok-trends/)
+3. **Jahresrückblick 2026** (stabil): #2026recap in Deutschland unverändert 11,8 Mio. Aufrufe in 7 Tagen. [Ignix, 26.12.](https://ignix.social/de/trends/tiktok)
+4. **"Was wünschst du dir für 2027?"** (steigend): 211 Creator nach 195 am Vortag. [Virlo, 26.12.](https://virlo.ai/trends)
+5. **"I'm With You" in Zeitlupe** (wieder steigend): 202 Creator, +37 %. [Virlo, 26.12.](https://virlo.ai/trends)
+6. **Diaschau, bei der pro Wort das Bild wechselt** (steigend): 134 Creator nach 119. [Virlo, 26.12.](https://virlo.ai/trends)
+7. **Konfetti auf den Takt ("Boom Clap")** (leicht fallend): 78 Creator, -6 %; könnte zu Silvester noch einmal anziehen. [Virlo, 26.12.](https://virlo.ai/trends)
+
 ## 2026-12-25, 23:45 Uhr
 
 Die Richtung vergleicht mit den Prüfungen davor; "neu" heißt: bei uns zum ersten Mal notiert. Virlo und Ignix lieferten dieselben Zahlen wie am Mittag (Virlo-Stand vom Morgen), dort ist also keine Bewegung seit 11:45 Uhr messbar. Punkte 2 und 3 stammen erstmals aus einer Tagesliste für YouTube Shorts, gemessen weltweit. Deutschland misst nur Ignix in Punkt 1.
