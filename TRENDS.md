@@ -2,6 +2,27 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2026-12-26, 23:45 Uhr
+
+Die Richtung vergleicht mit den Prüfungen davor; "neu" heißt: bei uns zum ersten Mal notiert. Die abgerufenen Seitenstände stammen vom 26.12., überwiegend von morgens bis mittags; Virlo nennt für die Datenbank den 25.12. Deutschland misst nur Ignix (Punkt 3), dort sind alle Zahlen seit 11:45 Uhr gleich. Die Shorts-Tagesliste ist weltweit und nennt kein genaues Datum ("vor 4 Stunden aktualisiert", abgerufen am 26.12. um 13:45 Uhr).
+
+**Trends**
+1. **"Warum ist das so?"-Erklärvideos** (steigend, neu als eigener Punkt): Eine kleine Alltagsfrage wird in 30 Sekunden bis 3 Minuten erklärt; Platz 1 fragt, warum Flugzeugtoiletten Aschenbecher haben (13,4 Mio. Aufrufe, +5,6 Mio. an einem Tag), Platz 5 erklärt Wasserpumpen ohne Strom (14,5 Mio.). Passt zum neuen 3D-Stil vom 27.12. [Shortstrends, 26.12.](https://shortstrends.com/)
+2. **Verrückte Bauprojekte** (fallend, aber weiter groß): Die 80 Gärten auf dem Parkhaus stehen jetzt bei 29,3 Mio. Aufrufen, der Tageszuwachs sank von 18 auf 3,6 Mio.; vom ersten auf den vierten Platz. [Shortstrends, 26.12.](https://shortstrends.com/)
+3. **Jahresrückblick 2026** (weltweit steigend, in Deutschland stabil): #theyearontiktok +315 % nach +258 % am Vortag; #2026recap in Deutschland unverändert 11,8 Mio. Aufrufe in 7 Tagen. Bei uns schon mehrfach umgesetzt. [Tokchart, 26.12.](https://tokchart.com/tiktok-trending-hashtags), [Ignix, 26.12.](https://ignix.social/de/trends/tiktok)
+4. **"Was wünschst du dir für 2027?"** (stabil): Weiter 211 Creator in 7 Tagen, zeitkritisch bis Silvester. [Virlo, 26.12.](https://virlo.ai/trends)
+5. **"Wer nicht zusammenpasst, gehört nicht zusammen"** (neu): Zwei Leute im gleichen Outfit, lippensynchron; 193 Creator, bestes Beispiel 3,9 Mio. Aufrufe. [Virlo, 26.12.](https://virlo.ai/trends)
+6. **Tiere, gezeichnet oder erklärt** (stark, neu notiert): Biber schützen ihre Jungen vor Wölfen (5,9 Mio.), Karpfen im Teich (4,9 Mio.), dazu Katzen-Cartoons mit 65 Videos und +3 % zur Vorwoche. [Shortstrends, 26.12.](https://shortstrends.com/), [Yotrends, 26.12.](https://yotrends.ai/en/tiktok-trends/)
+7. **Konfetti auf den Takt ("Boom Clap")** (fallend): 78 Creator, -14 % nach -6 % am Mittag; höchstens als Bildidee für Silvester. [Virlo, 26.12.](https://virlo.ai/trends)
+8. **Mond und Weltall** (fallend): #supermoon, #astronomy und #space fehlen jetzt in den Top-Hashtags der Shorts, vorn steht noch #christmas. [Shortstrends, 26.12.](https://shortstrends.com/)
+
+**Nebenbei:** Der größte TikTok-Trend bei Virlo (336 Creator) hängt an einer geschützten Anime-Figur und ist für uns tabu. In der Shorts-Tagesliste sind Videos von 1 bis 2 Minuten weiter am häufigsten (22 von 50), die mit 30 bis 60 Sekunden haben im Schnitt die meisten Aufrufe (10,8 Mio.).
+
+**Videoideen für morgen (Sonntag, 27.12.)**
+1. **"Warum hat jedes Flugzeugfenster ein winziges Loch?"**: 3D-Faktenvideo mit Erzähler. Kamera fährt vom Sitzplatz ins Fenster hinein, die Scheiben klappen auseinander, Luftteilchen strömen durch das Loch der mittleren Scheibe. Auflösung: Es gleicht den Druck aus, sodass die äußere Scheibe die Last trägt, und hält das Fenster weitgehend beschlagfrei. "Jedes" vor dem Bau prüfen und sonst durch "fast jedes" ersetzen, keine Airline zeigen. (Trend 1)
+2. **"Während du an Silvester frühstückst, ist dort schon 2027"**: Drehende 3D-Erdkugel, eine Konfettiwelle läuft mit deutscher Uhrzeit um die Welt. Start: 11 Uhr am 31.12. auf Kiritimati (UTC+14), wir um Mitternacht, als letzter bewohnter Ort Amerikanisch-Samoa (UTC-11) am 1.1. um 12 Uhr. Das Jahr beginnt also 25 Stunden lang immer wieder neu. Frage: "Wo würdest du feiern?" Zeitzonen vor dem Bau nachprüfen. (Trends 1 und 4)
+3. **"Zwei einzelne Socken suchen noch vor 2027 ihren Partner"**: Gezeichnete Socken mit Gesicht, eine gestreift, eine gepunktet, warten im Wäschekorb und lehnen jeden Bewerber ab. Hinter der Waschmaschine finden sie die echten Partner, die längst miteinander verheiratet sind. Ende: Die beiden gehen als ungleiches Paar los. Frage: "Wie viele einzelne Socken hast du?" (Trend 5)
+
 ## 2026-12-26, 11:45 Uhr
 
 Deutschland misst nur Ignix (Punkt 3). Die Shorts-Tagesliste zeigt kein genaues Datum ("vor 16 Stunden aktualisiert", abgerufen in der Nacht zum 26.12.).
