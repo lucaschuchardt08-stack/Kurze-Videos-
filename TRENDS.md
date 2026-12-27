@@ -2,6 +2,27 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2026-12-27, 23:45 Uhr
+
+Die Richtung vergleicht mit den Prüfungen davor; "neu" heißt: bei uns zum ersten Mal notiert. Frisch sind diesmal die Shorts-Tagesliste (weltweit, "vor 4 Stunden aktualisiert", abgerufen am 27.12. um 13:45 Uhr) und Ignix für Deutschland (27.12., letzte 7 Tage). Virlo zeigt denselben Stand wie am Mittag, dort ist also keine Bewegung messbar.
+
+**Trends**
+1. **"Wie funktioniert das?" und "Wozu ist das kleine Loch?"** (steigend): Vier der sechs stärksten Shorts erklären etwas, darunter ein Auto Schritt für Schritt (14,9 Mio. Aufrufe, +6,7 Mio. an einem Tag), ein Schutzanzug in 3D (7,2 Mio., +6,3 Mio.) und das winzige Loch in einem Spielecontroller (9,3 Mio., +6 Mio.). Passt genau zu unserem 3D-Stil. [Shortstrends, 27.12.](https://shortstrends.com/)
+2. **Putzen und Haushalt in Deutschland** (vermutlich steigend): #clean steht bei 49 Mio. Aufrufen in 7 Tagen, #haushaltstipps bei 27,3 Mio.; am 23.12. hatte das verwandte #cleaning 23,8 Mio. [Ignix, 27.12.](https://ignix.social/de/trends/tiktok)
+3. **Ferien** (steigend): #ferien in Deutschland 33,3 Mio. Aufrufe in 7 Tagen nach 13,2 Mio. am 24.12. [Ignix, 27.12.](https://ignix.social/de/trends/tiktok)
+4. **Verrückte Bauprojekte und Umbauten** (wieder steigend): Die 80 Gärten auf dem Parkhaus stehen bei 34,8 Mio. Aufrufen, der Tageszuwachs stieg von 3,6 auf 5,5 Mio.; dazu ein geheimes Zimmer unter einer losen Stufe (7,7 Mio.). [Shortstrends, 27.12.](https://shortstrends.com/)
+5. **Tiere, gezeichnet oder erklärt** (stabil): Eine Schlange sucht im Bau nach Jungtieren (6,4 Mio.), Katzen-Cartoons kommen auf 73 Videos nach 65. [Shortstrends, 27.12.](https://shortstrends.com/), [Yotrends, 27.12.](https://yotrends.ai/en/tiktok-trends/)
+6. **"Was wünschst du dir für 2027?"** (stabil, zeitkritisch bis 31.12.): Unverändert 212 Creator in 7 Tagen. [Virlo, 27.12.](https://virlo.ai/trends)
+7. **Foto friert in Zeitlupe ein** (neu): Eine Vorlage macht aus einem Foto ein Standbild-Video, 129 Videos von nur 23 Konten, also noch keine breite Welle. [Yotrends, 27.12.](https://yotrends.ai/en/tiktok-trends/)
+8. **Weihnachten** (fällt ab jetzt): #heiligabend (34,9 Mio.) und #froheweihnachten (29,5 Mio.) sind im 7-Tage-Wert für Deutschland noch groß, der Anlass ist aber vorbei. [Ignix, 27.12.](https://ignix.social/de/trends/tiktok)
+
+**Nebenbei:** Platz 1 der Shorts-Tagesliste, der größte Virlo-Trend und die größten deutschen Hashtags hängen an Filmfiguren, einer Anime-Figur oder einem Streamer und sind für uns tabu. Videos von 1 bis 2 Minuten sind weiter am häufigsten (23 von 50) und haben diesmal auch mehr Aufrufe im Schnitt (12,7 Mio.) als die mit 30 bis 60 Sekunden (8,6 Mio.). #2026recap fehlt in den abgerufenen deutschen Top 20.
+
+**Videoideen für morgen (Montag, 28.12.)** (Die Erklärungen sind noch nicht an Quellen geprüft, das gehört vor den Bau.)
+1. **"Wozu hat ein Vorhängeschloss unten ein winziges Loch?"**: 3D-Faktenvideo mit Erzähler. Regen läuft auf ein Schloss am Gartentor, die Kamera fährt durch das Loch hinein, das Gehäuse wird durchsichtig, Stifte und Feder werden sichtbar. Auflösung: Wasser kann ablaufen, statt innen zu rosten oder zu gefrieren, und Öl kommt leichter hinein. Nur das Loch erklären, nicht das Öffnen ohne Schlüssel; keine Marke zeigen. Frage: "Hast du das Loch schon mal bemerkt?" [Zum Nachprüfen](https://monroeengineering.com/blog/?p=19420) (Trend 1)
+2. **"Woher kommt die Wollmaus unter deinem Bett?"**: 3D-Reise auf Staubkorngröße. Eine Faser löst sich vom Pulli, schwebt mit dem Luftzug unters Bett, verhakt sich mit Haaren und Krümeln und wächst zur Kugel mit Augen. Ende: Der Staubsauger geht an, die Wollmaus schaut in die Kamera. Frage: "Wie heißt deine?" [Zum Nachprüfen](https://wissen.de/artikel/was-ist-eigentlich-staub) (Trends 1 und 2)
+3. **"Warum starten Sprudelbläschen immer an derselben Stelle?"**: Kamera taucht in ein Glas Sprudelwasser, bis eine winzige Faser am Glas so groß wie ein Tunnel wirkt. Darin sitzt Luft, dort sammelt sich Kohlensäure, und eine Blase nach der anderen steigt auf wie eine Perlenkette. Passt zum Anstoßen an Silvester, ohne Alkohol zu zeigen. Frage: "Was trinkst du um Mitternacht?" [Zum Nachprüfen](https://www.spektrum.de/news/warum-champagner-anders-blubbert-als-cola/2140068) (Trends 1 und 6)
+
 ## 2026-12-27, 11:45 Uhr
 
 Die Shorts-Tagesliste und der deutsche Hashtag-Stand (Ignix, heute nicht erreichbar) waren nicht frischer als gestern; neu gemessen hat nur Virlo (27.12., 7 Tage, weltweit).
