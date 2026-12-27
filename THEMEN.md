@@ -16,3 +16,4 @@
 | 2026-12-26 | 16:00 | Wir bauen ein Hochhaus aus Weihnachtsresten | Puppenhaus-Turm, Stock für Stock, mit Zimtstern-Bautrupp | 80xA0zfDER0 |
 | 2026-12-26 | 20:00 | So weit fliegst du, während du dieses Video schaust | Couch auf der Erde, Kilometerzähler läuft in Echtzeit mit | 5oUE06SGsOk |
 | 2026-12-27 | 16:00 | Warum sind Schiffe unten rot? | 3D-Faktenvideo mit Erzähler (neuer Stil) | eYMT1rj8Byc |
+| 2026-12-27 | 20:00 | Warum ist blaues Feuerwerk so schwierig? | 3D-Faktenvideo mit Erzähler, Stadt am Fluss und Blick in die Flamme | tWMvaR_yJSI |
