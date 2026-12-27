@@ -2,6 +2,21 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2026-12-27, 11:45 Uhr
+
+Die Shorts-Tagesliste und der deutsche Hashtag-Stand (Ignix, heute nicht erreichbar) waren nicht frischer als gestern; neu gemessen hat nur Virlo (27.12., 7 Tage, weltweit).
+
+**Trends**
+1. **Silvester und Feuerwerk** (steigend, zeitkritisch bis 31.12.): Laut mehreren Kalender- und Verbraucherseiten startet der Feuerwerksverkauf am 29.12. Für 20 Uhr genutzt. [Kleiner Kalender](https://www.kleiner-kalender.de/event/verkauf-von-feuerwerk/0865c.html), [drohnen.de](https://www.drohnen.de/74281/feuerwerk-2025-2026-in-deutschland-ab-wann-verkauf-was-ist-erlaubt-und-wo-gilt-boellerverbot/)
+2. **"Warum ist das so?"-Erklärvideos** (stark, kein neuer Messwert): Platz 1 der Shorts-Tagesliste mit 13,4 Mio. Aufrufen. Für 16 und 20 Uhr genutzt. [Shortstrends, Stand 26.12.](https://shortstrends.com/)
+3. **"Was wünschst du dir für 2027?"** (stabil): 212 Creator nach 211. [Virlo, 27.12.](https://virlo.ai/trends)
+4. **Gleiches Outfit, lippensynchron** (steigend): 200 Creator nach 193. [Virlo, 27.12.](https://virlo.ai/trends)
+5. **Reise-Rückblick 2026** (steigend, neu): 67 Creator, +191 %. [Virlo, 27.12.](https://virlo.ai/trends)
+6. **"I'm With You" in Zeitlupe** (fällt wieder): 167 Creator nach 202. [Virlo, 27.12.](https://virlo.ai/trends)
+7. **Konfetti auf den Takt ("Boom Clap")** (fallend): 70 Creator, -30 %. [Virlo, 27.12.](https://virlo.ai/trends)
+
+**Eigene Aufrufe (Sonntag, Stand 27.12. gegen 12 Uhr):** Supermond 1.239 (online 21:11), Weihnachtssprache 1.200 (12:00), Heiligabend 16 gegen 22 Uhr 1.198 (21:12), Couch durchs All 1.014 (20:00, erst 16 Stunden online), Weihnachtsmann-Zeit 800 (16:00), Erfolgstorte 595 (08:00), Hochhaus 344 (16:00), Jahresrückblick 265, Karton 66, Handyfotos 9, 540.000 Sekunden 2, Kugelrennen 0. Weltall und Abendtermine ab 20 Uhr laufen am besten; am 25.12. lagen mit bis zu sechs Videos an einem Tag vier davon fast bei null.
+
 ## 2026-12-26, 23:45 Uhr
 
 Die Richtung vergleicht mit den Prüfungen davor; "neu" heißt: bei uns zum ersten Mal notiert. Die abgerufenen Seitenstände stammen vom 26.12., überwiegend von morgens bis mittags; Virlo nennt für die Datenbank den 25.12. Deutschland misst nur Ignix (Punkt 3), dort sind alle Zahlen seit 11:45 Uhr gleich. Die Shorts-Tagesliste ist weltweit und nennt kein genaues Datum ("vor 4 Stunden aktualisiert", abgerufen am 26.12. um 13:45 Uhr).
