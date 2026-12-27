@@ -1,0 +1,9 @@
+# Englischer Kanal (Windsor-Konto 280112), US-Zeiten
+
+Getrennt vom deutschen Kanal. Diese Termine zählen nicht für die deutschen Videos um 16 und 20 Uhr.
+Bauweise: `werkzeuge/3d/englisch/` (gemeinsame Grundlage `common.js`, englische Stimme in `stimme.py`).
+
+| Datum | US-Ostküste | Titel | YouTube-ID |
+|---|---|---|---|
+| 2026-12-28 | 2 PM ET | Why does New York drop a ball on New Year's Eve? | K9trBhSPE80 |
+| 2026-12-28 | 7 PM ET | Why do they spray planes green before takeoff? | siehe YouTube |
