@@ -6,4 +6,4 @@ Bauweise: `werkzeuge/3d/englisch/` (gemeinsame Grundlage `common.js`, englische 
 | Datum | US-Ostküste | Titel | YouTube-ID |
 |---|---|---|---|
 | 2026-12-28 | 2 PM ET | Why does New York drop a ball on New Year's Eve? | K9trBhSPE80 |
-| 2026-12-28 | 7 PM ET | Why do they spray planes green before takeoff? | siehe YouTube |
+| 2026-12-28 | 7 PM ET | Why do they spray planes green before takeoff? | YLaJYu3kRlk |
