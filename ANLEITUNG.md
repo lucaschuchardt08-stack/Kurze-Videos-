@@ -8,6 +8,7 @@ Format: 1080x1920, 30 fps, 15 bis 35 Sekunden, H.264 + AAC, unter 50 MB, Sprache
 - Inhalt wie die fünf Videos vom 28. bis 30.12.: Frage oder Behauptung in den ersten 2 Sekunden, "Warum"-Fragen, Selbsttests, verblüffende Zahlen- und Größenvergleiche, Wortherkunft. 24 bis 34 Sekunden, 6 bis 9 Szenen, jede mit eigener Bewegung. Am Ende eine Frage an die Zuschauer, letztes Bild wie das erste (Schleife).
 - Text oben, höchstens 4 Wörter pro Einblendung, weiß; die wichtigste Zahl groß in Gelb (`titel(..., zahl=True)`). Dazu die mitlaufenden Untertitel bei y=1370. Motiv zwischen y=370 und y=1300, Köpfe nie hinter der Überschrift.
 - **Ton: nur Stimme und ein Whoosh beim Szenenwechsel, keine Musik.**
+- **Stimme energiegeladen** (Wunsch des Nutzers vom 28.12.2026): `stimme.py` aus `werkzeuge/2d` nutzt dafür Sprecher 5 und wählt die lebhafteste verständliche Aufnahme. Kurze, direkte Sätze schreiben, den Zuschauer ansprechen und in `sprich` mit Ausrufezeichen betonen, vor allem im ersten Satz. Pausen kurz halten (0.1 bis 0.2).
 - Karten und Größenvergleiche immer maßstabsgetreu (`karten/`, flächentreue Projektion). Zahlen im Bild müssen zum Gesprochenen passen.
 - Echte Fotos nur, wenn sie nachweislich gemeinfrei sind; KI-Bilder nie als echte Fotos ausgeben.
 
