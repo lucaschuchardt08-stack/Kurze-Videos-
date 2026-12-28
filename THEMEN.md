@@ -17,3 +17,8 @@
 | 2026-12-26 | 20:00 | So weit fliegst du, während du dieses Video schaust | Couch auf der Erde, Kilometerzähler läuft in Echtzeit mit | 5oUE06SGsOk |
 | 2026-12-27 | 16:00 | Warum sind Schiffe unten rot? | 3D-Faktenvideo mit Erzähler (neuer Stil) | eYMT1rj8Byc |
 | 2026-12-27 | 20:00 | Warum ist blaues Feuerwerk so schwierig? | 3D-Faktenvideo mit Erzähler, Stadt am Fluss und Blick in die Flamme | tWMvaR_yJSI |
+| 2026-12-28 | 16:00 | Du schaffst es nicht, diesen Geldschein zu fangen | 2D-Erklärfilm, Selbsttest Reaktionszeit | 6aiq83DCAVY |
+| 2026-12-28 | 20:00 | Drei Fotos, die aussehen wie Fake (alle echt!) | Echte gemeinfreie Fotos mit Erzähler | 7dYa3cf7aLU |
+| 2026-12-29 | 16:00 | Diese drei Zahlen glaubt dir keiner | 2D-Karten und Zähler (Afrika, Pazifik, Bäume) | 3Y4O29puuLw |
+| 2026-12-29 | 20:00 | Warum sagen wir alle OK? | 2D-Erklärfilm, Wortherkunft | ao5zTVSTeYg |
+| 2026-12-30 | 16:00 | Warum zitterst du, wenn dir kalt ist? | 2D-Erklärfilm, Körper | Ith0jCrc9Qc |

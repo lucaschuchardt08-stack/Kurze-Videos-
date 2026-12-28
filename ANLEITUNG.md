@@ -2,7 +2,23 @@
 
 Format: 1080x1920, 30 fps, 15 bis 35 Sekunden, H.264 + AAC, unter 50 MB, Sprache Deutsch.
 
-## Stil (Wunsch des Nutzers seit 26.12.2026, gilt für alle täglichen Videos)
+## Stil deutscher Kanal (Wunsch des Nutzers seit 28.12.2026, gilt ab sofort)
+**Flacher 2D-Erklärfilm mit Erzähler, OHNE vidIQ und ohne andere bezahlte KI.** Musterbeispiel: `werkzeuge/2d/beispiel_zittern/` (vor dem Bauen `film2d.py still` laufen lassen und ansehen). Weitere Vorlage für Karten und Zähler: `werkzeuge/2d/beispiel_drei_zahlen_*.py`. Der englische Kanal bleibt vorerst beim 3D-Stil weiter unten.
+- Einfache Formen ohne Umrisse, dunkler Hintergrund mit weichem Lichtschein, warme Farben, gelbe Akzente. Figuren mit Gesicht und Gestik, Gegenstände groß und sofort erkennbar.
+- Inhalt wie die fünf Videos vom 28. bis 30.12.: Frage oder Behauptung in den ersten 2 Sekunden, "Warum"-Fragen, Selbsttests, verblüffende Zahlen- und Größenvergleiche, Wortherkunft. 24 bis 34 Sekunden, 6 bis 9 Szenen, jede mit eigener Bewegung. Am Ende eine Frage an die Zuschauer, letztes Bild wie das erste (Schleife).
+- Text oben, höchstens 4 Wörter pro Einblendung, weiß; die wichtigste Zahl groß in Gelb (`titel(..., zahl=True)`). Dazu die mitlaufenden Untertitel bei y=1370. Motiv zwischen y=370 und y=1300, Köpfe nie hinter der Überschrift.
+- **Ton: nur Stimme und ein Whoosh beim Szenenwechsel, keine Musik.**
+- Karten und Größenvergleiche immer maßstabsgetreu (`karten/`, flächentreue Projektion). Zahlen im Bild müssen zum Gesprochenen passen.
+- Echte Fotos nur, wenn sie nachweislich gemeinfrei sind; KI-Bilder nie als echte Fotos ausgeben.
+
+## 2D bauen
+1. `bash werkzeuge/2d/start.sh /home/claude/arbeit1`
+2. `skript.json` schreiben, `python3 stimme.py`. "10 mal" statt "zehnmal" bei der Spracherkennung ist kein Fehler.
+3. `szenen.py` neu schreiben: `def szene(i,x,t,d)`. `flach.py` liefert Figur, Hand, Geldschein, Thermometer, Stoppuhr, Schein, Wärmewellen, Titel. Für jedes Thema eigene Motive dazu zeichnen, keine umgefärbte Kopie.
+4. `python3 film2d.py still`, `uebersicht.png` ansehen und verbessern, bis alles stimmt.
+5. `python3 film2d.py render`, `python3 ton.py 96 0 1`, `bash fertig.sh ZIEL.mp4`. Danach Bilder aus dem fertigen Video ansehen.
+
+## 3D-Stil (seit 28.12.2026 nur noch für den englischen Kanal)
 **3D-Faktenvideo mit Erzähler.** Musterbeispiel: `videos/2026-12-27-1600-schiffe-unten-rot.mp4`, vor dem Bauen Bilder daraus ansehen.
 - Eine verblüffende Frage ("Warum ist X so?"), die in 20 bis 30 Sekunden erklärt wird: Technik, Natur, Bauwerke, Alltag, Tiere, Weltall, Geschichte von Erfindungen.
 - Echte 3D-Welt mit Licht, Schatten, Dunst und langsamer Kamerafahrt. 7 bis 9 Szenen, pro Satz eine: Totale, Nahaufnahme, Schnittbild, Vorher/Nachher.
