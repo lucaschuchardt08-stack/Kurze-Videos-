@@ -2,6 +2,20 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2026-12-28, 11:45 Uhr
+
+Beide Termine für heute (16 und 20 Uhr) waren schon mit fertigen Videos belegt, daher nur die Trendprüfung. Frisch gemessen hat Virlo (28.12., 7 Tage, weltweit). Shortstrends und Yotrends zeigen noch den Stand vom 27.12., Ignix (Deutschland) war nicht erreichbar.
+
+**Trends**
+1. **Silvester und Feuerwerk** (Anlass, zeitkritisch bis 31.12.): Der Verkauf startet morgen, am 29.12. [Ruhr Nachrichten, 28.12.](https://ruhrnachrichten.de/service/silvesterfeuerwerk-2026-kaufen-wann-aldi-lidl-rewe-kaufland-edeka-penny-boeller-raketen-batterien-w822056-2001038500)
+2. **Silvesterwetter** (Anlass, neu): Mild mit bis zu etwa 10 Grad, an Neujahr in den Bergen Schnee und Sturm. Als Aufhänger nur für harmlose Warum-Fragen zu Wetter und Schnee. [Berliner Zeitung, 28.12.](https://www.berliner-zeitung.de/article/silvester-jetzt-doch-bis-zu-10-grad-an-neujahr-drohen-100-kmh-und-15-zentimeter-schnee-10738533)
+3. **"Was wünschst du dir für 2027?"** (stabil): 214 Creator nach 212. [Virlo, 28.12.](https://virlo.ai/trends)
+4. **"Wie funktioniert das?"-Erklärvideos** (stark, kein neuer Messwert): Drei der fünf stärksten Shorts erklären Technik oder Alltagsdinge. [Shortstrends, Stand 27.12.](https://shortstrends.com/)
+5. **Diaschau, bei der pro Wort das Bild wechselt** (fallend): 104 Creator nach 134 am 26.12. [Virlo, 28.12.](https://virlo.ai/trends)
+6. **Gleiches Outfit, lippensynchron** (fällt leicht): 184 Creator nach 200. [Virlo, 28.12.](https://virlo.ai/trends)
+7. **Reise-Rückblick 2026** (stabil): 66 Creator nach 67. [Virlo, 28.12.](https://virlo.ai/trends)
+8. **"I'm With You" in Zeitlupe** (fallend): 152 Creator nach 167. [Virlo, 28.12.](https://virlo.ai/trends)
+
 ## 2026-12-27, 23:45 Uhr
 
 Die Richtung vergleicht mit den Prüfungen davor; "neu" heißt: bei uns zum ersten Mal notiert. Frisch sind diesmal die Shorts-Tagesliste (weltweit, "vor 4 Stunden aktualisiert", abgerufen am 27.12. um 13:45 Uhr) und Ignix für Deutschland (27.12., letzte 7 Tage). Virlo zeigt denselben Stand wie am Mittag, dort ist also keine Bewegung messbar.
