@@ -1,7 +1,7 @@
 # Englischer Kanal (Windsor-Konto 280112), US-Zeiten
 
 Getrennt vom deutschen Kanal. Diese Termine zählen nicht für die deutschen Videos um 16 und 20 Uhr.
-Bauweise: `werkzeuge/3d/englisch/` (gemeinsame Grundlage `common.js`, englische Stimme in `stimme.py`).
+Bauweise seit 28.12.2026: 2D-Stil wie auf dem deutschen Kanal, `bash werkzeuge/2d/start.sh ORDNER en` (siehe ANLEITUNG.md). Die beiden Videos vom 28.12. sind noch im alten 3D-Stil.
 
 | Datum | US-Ostküste | Titel | YouTube-ID |
 |---|---|---|---|
