@@ -2,6 +2,27 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2026-12-28, 23:45 Uhr
+
+Die Richtung vergleicht mit den Prüfungen davor; "neu" heißt: bei uns zum ersten Mal notiert. Alle Seitenstände stammen vom 28.12., abgerufen zwischen 13:45 und 15 Uhr deutscher Zeit, der Abend ist also nicht erfasst. Shortstrends nennt kein genaues Datum ("vor 4 Stunden aktualisiert"). Shortstrends und Virlo messen weltweit, Yotrends die USA. Deutschland misst nur Ignix, dort sind die Zahlen trotz neuem Datum dieselben wie am 27.12.
+
+**Trends**
+1. **"Wie funktioniert das?" und "Wie baut man das?"** (stabil auf hohem Stand): Neu in den Top 15 der Shorts sind gestreifte Zahnpasta (9,1 Mio. Aufrufe, +4,1 Mio. an einem Tag) und ein Brückenpfeiler unter Wasser (13,8 Mio., +4 Mio.). [Shortstrends, 28.12.](https://shortstrends.com/)
+2. **Geschichte als Erklärfilm** (steigend, neu als eigener Punkt): Die Entwicklung der Kriegsschiffe (11 Mio., +8,6 Mio.), eine List mit Vogelscheuchen (17,6 Mio., +8,4 Mio.) und eine mittelalterliche Falle (15,3 Mio., +6,9 Mio.) stehen auf den Plätzen 2, 3 und 5. Für uns nur ohne Krieg und Gewalt, etwa als Geschichte eines Alltagsdings. [Shortstrends, 28.12.](https://shortstrends.com/)
+3. **Gegenstände erzählen in der Ich-Form** (neu): Eine Zeitkapsel wird geöffnet und spricht selbst (8,9 Mio., +4,2 Mio.), ein Geschenk redet (6,8 Mio., +4,1 Mio.), Schulsachen retten den Tag (17,3 Mio., +8,1 Mio.). [Shortstrends, 28.12.](https://shortstrends.com/)
+4. **Reise-Rückblick 2026** (steigend): 85 Creator nach 66 am Mittag, +158 % zur Vorwoche. [Virlo, 28.12.](https://virlo.ai/trends)
+5. **"Was wünschst du dir für 2027?"** (stabil, zeitkritisch bis 31.12.): Unverändert 214 Creator, der stärkste Tag war aber schon der 23.12. [Virlo, 28.12.](https://virlo.ai/trends)
+6. **Verrückte Bauprojekte** (fällt leicht): Die 80 Gärten auf dem Parkhaus stehen bei 39 Mio. Aufrufen, der Tageszuwachs sank von 5,5 auf 4,2 Mio. [Shortstrends, 28.12.](https://shortstrends.com/)
+7. **Katzen-Cartoons** (steigt leicht): 77 Videos nach 73, allerdings von nur 14 Konten. [Yotrends, 28.12.](https://yotrends.ai/en/tiktok-trends/)
+8. **Putzen und Haushalt in Deutschland** (stabil, kein neuer Messwert): #clean 49 Mio. und #haushaltstipps 27,3 Mio. Aufrufe in 7 Tagen. [Ignix, 28.12.](https://ignix.social/de/trends/tiktok)
+
+**Nebenbei:** Die größten Trends bei Virlo und die größten deutschen Hashtags hängen weiter an Anime-Figuren und einem Streamer und sind für uns tabu. Shorts von 1 bis 2 Minuten sind am häufigsten (18 von 50) und haben im Schnitt die meisten Aufrufe (15,2 Mio.; 30 bis 60 Sekunden: 10 Mio.). Anlässe: Feuerwerksverkauf ab 29.12., Silvester, Anfang Januar der sonnennächste Punkt der Erde.
+
+**Videoideen für morgen (Dienstag, 29.12.)** (Die Erklärungen sind noch nicht an Quellen geprüft, das gehört vor den Bau. Beide Termine am 29.12. und der um 16 Uhr am 30.12. sind laut THEMEN.md schon belegt.)
+1. **"Ich bin dein Kalender 2026 und habe noch drei Tage"**: Ein gezeichneter Wandkalender mit Gesicht erzählt in der Ich-Form: im Januar bewundert, im März vergessen umzublättern, seit August hängt er schief. Dann klingelt es, und der neue Kalender steht vor der Tür. Ende: Er wird nicht weggeworfen, sondern zu Geschenkpapier. Frage: "Welchen Monat würdest du noch mal aufschlagen?" "Drei Tage" stimmt nur am 29.12., sonst anpassen. (Trends 3 und 5)
+2. **"Warum kommt Zahnpasta gestreift aus der Tube?"**: 2D-Schnittbild. Die Kamera fährt in die Tube, die Farben liegen getrennt, erst am Ausgang legt sich die Farbe als Streifen auf das Weiß. Auflösung vorher prüfen, denn es gibt mehrere Bauarten. Keine Marke zeigen, nichts über Zahngesundheit sagen. Frage: "Hast du schon mal eine Tube aufgeschnitten?" [Zum Nachprüfen](https://www.aip.org/inside-science/how-the-toothpaste-got-its-stripes) (Trends 1 und 2)
+3. **"Anfang Januar sind wir der Sonne am nächsten. Warum ist es dann kalt?"**: Die Erde zieht auf ihrer leicht ovalen Bahn, der Abstandszähler läuft mit und ist im Januar rund 5 Mio. Kilometer kleiner als im Juli. Auflösung: Die Neigung der Erdachse macht die Jahreszeiten, nicht der Abstand. Weltall lief bei uns zuletzt am besten. Genaues Datum für 2027 vor dem Bau prüfen. [Zum Nachprüfen](https://www.sterngucker.de/wissen/perihel-aphel/) (Trend 1)
+
 ## 2026-12-28, 11:45 Uhr
 
 Beide Termine für heute (16 und 20 Uhr) waren schon mit fertigen Videos belegt, daher nur die Trendprüfung. Frisch gemessen hat Virlo (28.12., 7 Tage, weltweit). Shortstrends und Yotrends zeigen noch den Stand vom 27.12., Ignix (Deutschland) war nicht erreichbar.
