@@ -2,6 +2,27 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2026-12-29, 23:45 Uhr
+
+Die Richtung vergleicht mit dem Eintrag vom 28.12., 23:45 Uhr (vom 29.12. mittags gibt es keinen); "neu" heißt: bei uns zum ersten Mal notiert. Alle Seitenstände stammen vom 29.12.: Virlo von 5 Uhr, Yotrends von 14 Uhr, Shortstrends von 15:45 Uhr deutscher Zeit ("vor 6 Stunden aktualisiert", kein genaues Datum). Der Abend ist also nicht erfasst. Shortstrends zeigte nur die Plätze 1 bis 16 von 50. Shortstrends und Virlo messen weltweit, Yotrends die USA; Ignix (Deutschland) wurde diesmal nicht erreicht, deutsche Messwerte fehlen daher.
+
+**Trends**
+1. **"Wie funktioniert das?" und verborgene Orte** (steigend, vierte Prüfung in Folge weit vorn): Neu auf Platz 1 ist die Frage, wo Piloten auf Langstrecken schlafen (23 Mio. Aufrufe, +14,4 Mio. an einem Tag), dazu der Bau von Staudämmen (7,4 Mio., +3,4 Mio.). [Shortstrends, 29.12.](https://shortstrends.com/)
+2. **Rätsel zum Mitdenken** (neu): "Passt der Teppich mit nur einem Schnitt?" steht mit 8,6 Mio. Aufrufen, alle an einem Tag, auf Platz 2, #math ist der führende Hashtag. [Shortstrends, 29.12.](https://shortstrends.com/)
+3. **Gegenstände mit eigener Stimme oder Rolle** (stabil): Ein getretenes Stück Eis stellt sich in der Ich-Form vor (9,8 Mio., +5,2 Mio.), die Schulsachen stehen bei 24,3 Mio., ihr Tageszuwachs sank von 8,1 auf 7 Mio. [Shortstrends, 29.12.](https://shortstrends.com/)
+4. **Geschichte als Erklärfilm** (fallend, aber weiter groß): Bei den Kriegsschiffen sank der Tageszuwachs von 8,6 auf 5,2 Mio., bei der mittelalterlichen Falle von 6,9 auf 3,1 Mio. [Shortstrends, 29.12.](https://shortstrends.com/)
+5. **Reise-Rückblick 2026** (steigend, zweite Prüfung in Folge): 96 Creator nach 85, oft mit einem 3D-Globus und Flugrouten. [Virlo, 29.12.](https://virlo.ai/trends)
+6. **Das mollige Haustier "auf Diät"** (neu): Das Tier rechtfertigt sich per Text oder Lippenbewegung, 236 Creator in 7 Tagen, stärkster Tag war der 27.12. Für uns höchstens als harmloser Tierwitz ohne Diätthema. [Virlo, 29.12.](https://virlo.ai/trends)
+7. **"Was wünschst du dir für 2027?"** (stabil, endet am 31.12.): 215 Creator nach 214; dazu in den USA erste Foto-Übergänge "Tschüss 2026, hallo 2027" (10 Videos, noch sehr klein). [Virlo, 29.12.](https://virlo.ai/trends), [Yotrends, 29.12.](https://yotrends.ai/en/tiktok-trends/)
+8. **Silvester und Feuerwerk** (Anlass, bis 31.12.): Der Verkauf in Deutschland hat heute begonnen. [Ruhr Nachrichten, 29.12.](https://ruhrnachrichten.de/service/silvesterfeuerwerk-2026-kaufen-wann-aldi-lidl-rewe-kaufland-edeka-penny-boeller-raketen-batterien-w822056-2001038500)
+
+**Nebenbei:** Der größte Virlo-Trend (365 Creator) hängt weiter an einer Anime-Figur und ist für uns tabu. "I'm With You" in Zeitlupe (129 Creator nach 152) und "Boom Clap" (61, -41 %) lassen nach. Shorts von 1 bis 2 Minuten sind am häufigsten (21 von 50, im Schnitt 13,2 Mio. Aufrufe), die mit 30 bis 60 Sekunden liegen mit 11,8 Mio. aber nicht weit dahinter.
+
+**Videoideen für morgen (Mittwoch, 30.12.)** (16 Uhr ist laut THEMEN.md belegt, 20 Uhr noch frei. Die Sachaussagen in 2 und 3 sind noch nicht an Quellen geprüft, das gehört vor den Bau.)
+1. **"Ein Schnitt, und der Teppich passt. Schaffst du das?"**: Selbsttest als 2D-Film. Das Zimmer ist 12 mal 12 Felder groß, der Teppich 16 mal 9. Drei Sekunden Zeit zum Nachdenken, ein gerader Schnitt scheitert. Auflösung: ein Schnitt als Treppe, jede Stufe 4 Felder breit und 3 hoch, dann eine Stufe verschieben, und es passt genau. Die Rechnung ist geprüft: beide Flächen haben 144 Felder. Eigene Gestaltung, nicht das Vorbild nachbauen. Frage: "Hast du es vor der Auflösung gesehen?" (Trend 2)
+2. **"Wo schläfst du, wenn es kein Unten gibt?"**: Eine Astronautin sucht in der Raumstation ihr Bett: Boden, Wand, Decke, alles ist gleich. Auflösung: ein Schlafsack, an der Wand befestigt, in einer Kabine so klein wie ein Schrank, und draußen geht rund 16-mal am Tag die Sonne auf. Keine echte Person und kein Logo zeigen. Frage: "Könntest du so schlafen?" Weltall lief bei uns bisher am besten. (Trend 1)
+3. **"Ich bin ein Eiswürfel. Warum gehe ich nicht unter?"**: Ein Eiswürfel mit Gesicht erzählt in der Ich-Form, wie er ins Wasserglas fällt und wieder auftaucht. Auflösung: Wasser dehnt sich beim Gefrieren um rund 9 Prozent aus, deshalb ist Eis leichter als gleich viel Wasser und etwa ein Zehntel schaut heraus. Ende: Er schmilzt und sagt: "Bis gleich im Gefrierfach." Frage: "Welcher Gegenstand soll als Nächstes reden?" (Trend 3)
+
 ## 2026-12-28, 23:45 Uhr
 
 Die Richtung vergleicht mit den Prüfungen davor; "neu" heißt: bei uns zum ersten Mal notiert. Alle Seitenstände stammen vom 28.12., abgerufen zwischen 13:45 und 15 Uhr deutscher Zeit, der Abend ist also nicht erfasst. Shortstrends nennt kein genaues Datum ("vor 4 Stunden aktualisiert"). Shortstrends und Virlo messen weltweit, Yotrends die USA. Deutschland misst nur Ignix, dort sind die Zahlen trotz neuem Datum dieselben wie am 27.12.
