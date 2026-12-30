@@ -9,3 +9,5 @@ Bauweise seit 28.12.2026: 2D-Stil wie auf dem deutschen Kanal, `bash werkzeuge/2
 | 2026-12-28 | 7 PM ET | Why do they spray planes green before takeoff? | YLaJYu3kRlk |
 | 2026-12-29 | 2 PM ET | You sing Auld Lang Syne every year. What does it mean? | UCHYl3jyUCg |
 | 2026-12-29 | 7 PM ET | What if the New Year's countdown started at 1 billion? | Qu1imj8hHro |
+| 2026-12-30 | 2 PM ET | December means TEN. So why is it month 12? | -V2wN66Maxo |
+| 2026-12-30 | 7 PM ET | Earth is closest to the Sun this Saturday. Why is it winter? | QBrOMQzDx6w |
