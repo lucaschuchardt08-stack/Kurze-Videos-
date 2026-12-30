@@ -11,7 +11,7 @@ Dünne Datenlage: Frisch vom 30.12. ist nur Yotrends (USA, Stand 14 Uhr deutsche
 2. **Jahresrückblick 2026** (steigend): #2026recap und #TheYearonTikTok stehen bei Yotrends als "neu diese Woche" auf Platz 5, 11 Videos von 11 verschiedenen Konten; nach dem 31.12. dürfte das schnell vorbei sein. [Yotrends, 30.12.](https://yotrends.ai/en/tiktok-trends/)
 3. **Tierrettung** (neu): Appelle und Clips rund um gerettete Tiere, 14 Videos von 13 Konten, Platz 2. Für uns nur gezeichnet und mit gutem Ende. [Yotrends, 30.12.](https://yotrends.ai/en/tiktok-trends/)
 4. **Foto friert in Zeitlupe ein** (Richtung offen): Platz 1 mit 19 Videos von 11 Konten; am 27.12. standen dort 129 Videos von 23 Konten, der Zählzeitraum könnte aber ein anderer sein. [Yotrends, 30.12.](https://yotrends.ai/en/tiktok-trends/)
-5. **Shampoo-Streich ohne Ende** (neu): Der Schaum hört nie auf, weil jemand heimlich nachgießt; 11 Videos, aber nur 6 Konten. [Yotrends, 30.12.](https://yotrends.ai/en/tiktok-trends/)
+5. **Shampoo-Streich ohne Ende** (neu): Streichvideos rund um Shampoo, die Quelle beschreibt den Ablauf nicht näher; 11 Videos, aber nur 6 Konten. [Yotrends, 30.12.](https://yotrends.ai/en/tiktok-trends/)
 6. **Rhythmusspiel "Zehen im Takt krümmen"** (neu bei uns): Zuschauer machen vor dem Bildschirm mit, 64 Creator in 7 Tagen. [Virlo, 29.12.](https://virlo.ai/trends)
 7. **"Was wünschst du dir für 2027?"** (kein neuer Messwert, endet morgen): Weiter 215 Creator. [Virlo, 29.12.](https://virlo.ai/trends)
 
