@@ -2,6 +2,26 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2026-12-30, 23:45 Uhr
+
+Dünne Datenlage: Frisch vom 30.12. ist nur Yotrends (USA, Stand 14 Uhr deutscher Zeit). Virlo (weltweit) lieferte noch denselben Stand vom 29.12., 5 Uhr, wie bei der letzten Prüfung. Shortstrends und Ignix (Deutschland) wurden nicht erreicht, es fehlen also neue Zahlen für YouTube Shorts und deutsche Messwerte; auch für Instagram Reels fand sich nichts Frisches. Vom 30.12. mittags gibt es keinen Eintrag, die Richtung vergleicht daher mit dem 29.12., 23:45 Uhr. "Neu" heißt: bei uns zum ersten Mal notiert.
+
+**Trends**
+1. **Silvester und Jahreswechsel** (steigend, Höhepunkt morgen): Der Anlass bestimmt den Tag, dazu melden die Medien Schnee, Gewitter und Sturmböen. Vom Wetterbericht lag nur die Überschrift vor, Details vor einer Nutzung nachlesen. [Berliner Zeitung](https://www.berliner-zeitung.de/article/schnee-gewitter-und-boeen-von-ueber-100-kmh-das-wetter-dreht-zu-silvester-auf-10746803)
+2. **Jahresrückblick 2026** (steigend): #2026recap und #TheYearonTikTok stehen bei Yotrends als "neu diese Woche" auf Platz 5, 11 Videos von 11 verschiedenen Konten; nach dem 31.12. dürfte das schnell vorbei sein. [Yotrends, 30.12.](https://yotrends.ai/en/tiktok-trends/)
+3. **Tierrettung** (neu): Appelle und Clips rund um gerettete Tiere, 14 Videos von 13 Konten, Platz 2. Für uns nur gezeichnet und mit gutem Ende. [Yotrends, 30.12.](https://yotrends.ai/en/tiktok-trends/)
+4. **Foto friert in Zeitlupe ein** (Richtung offen): Platz 1 mit 19 Videos von 11 Konten; am 27.12. standen dort 129 Videos von 23 Konten, der Zählzeitraum könnte aber ein anderer sein. [Yotrends, 30.12.](https://yotrends.ai/en/tiktok-trends/)
+5. **Shampoo-Streich ohne Ende** (neu): Der Schaum hört nie auf, weil jemand heimlich nachgießt; 11 Videos, aber nur 6 Konten. [Yotrends, 30.12.](https://yotrends.ai/en/tiktok-trends/)
+6. **Rhythmusspiel "Zehen im Takt krümmen"** (neu bei uns): Zuschauer machen vor dem Bildschirm mit, 64 Creator in 7 Tagen. [Virlo, 29.12.](https://virlo.ai/trends)
+7. **"Was wünschst du dir für 2027?"** (kein neuer Messwert, endet morgen): Weiter 215 Creator. [Virlo, 29.12.](https://virlo.ai/trends)
+
+**Nebenbei:** Der größte Virlo-Trend hängt weiter an einer Anime-Figur, weitere Trends an Filmen, Serien und echten Personen, alles für uns tabu. "Wie funktioniert das?"-Erklärvideos lagen bis zum 29.12. in jeder Prüfung weit vorn, heute gab es dafür keinen Messwert.
+
+**Videoideen für morgen (Donnerstag, 31.12.)** (Beide Termine sind laut THEMEN.md noch frei. Sachaussagen vor dem Bau an Quellen prüfen.)
+1. **"Zähl mit: So weit weg ist das Feuerwerk"**: Selbsttest als 2D-Film. Eine Rakete platzt lautlos am Horizont, ein Zähler läuft: eins, zwei, drei, dann erst der Knall. Auflösung: Das Licht ist praktisch sofort da, der Schall schafft nur rund einen Kilometer in 3 Sekunden, also Sekunden durch 3 gleich Kilometer. Zweite Runde zum Mitraten: 6 Sekunden, also 2 Kilometer. Nur Zuschauen aus der Ferne zeigen, kein Anzünden. Frage: "Wie viele Sekunden waren es bei dir?" Sofort am selben Abend ausprobierbar. (Trends 1 und 6)
+2. **"Ich bin die letzte Sekunde von 2026"**: Eine kleine Sekunde mit Gesicht steht seit Januar in der Schlange, mit der Nummer 31.536.000 (365 mal 86.400, nachgerechnet). Vor ihr gehen die anderen dran: eine Sekunde Lachen, eine Sekunde Schlüsselsuche. Dann ist sie dran, alle zählen laut mit, und nach genau einer Sekunde ist sie vorbei. Ende: Die erste Sekunde von 2027 winkt. Frage: "Welche Sekunde aus 2026 würdest du behalten?" Weit genug weg vom Zählervideo vom 25.12. bleiben: Figur und Geschichte statt Vergleichen. (Trends 1 und 2)
+3. **"Links zwei, rechts drei: Schaffen das deine Hände?"**: Rhythmusspiel in drei Stufen mit eigenem Klang. Erst klopfen beide Hände gleich, dann links zweimal pro Takt, dann rechts dreimal dazu; leuchtende Kreise zeigen jeden Schlag. Auflösung: Die Hände wollen im gleichen Takt bleiben, deshalb kippt fast jeder zurück. Der Trick: beide als ein gemeinsames Muster lernen. Frage: "Bis zu welcher Stufe bist du gekommen?" (Trend 6)
+
 ## 2026-12-29, 23:45 Uhr
 
 Die Richtung vergleicht mit dem Eintrag vom 28.12., 23:45 Uhr (vom 29.12. mittags gibt es keinen); "neu" heißt: bei uns zum ersten Mal notiert. Alle Seitenstände stammen vom 29.12.: Virlo von 5 Uhr, Yotrends von 14 Uhr, Shortstrends von 15:45 Uhr deutscher Zeit ("vor 6 Stunden aktualisiert", kein genaues Datum). Der Abend ist also nicht erfasst. Shortstrends zeigte nur die Plätze 1 bis 16 von 50. Shortstrends und Virlo messen weltweit, Yotrends die USA; Ignix (Deutschland) wurde diesmal nicht erreicht, deutsche Messwerte fehlen daher.
