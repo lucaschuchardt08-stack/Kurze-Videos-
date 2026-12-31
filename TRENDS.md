@@ -2,6 +2,27 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2026-12-31, 23:45 Uhr
+
+Frisch ist nur Shortstrends (YouTube Shorts, weltweit): abgerufen am 31.12. um 13:45 Uhr deutscher Zeit, laut Seite "vor 4 Stunden aktualisiert", sichtbar nur Platz 1 bis 16 von 50. Der Silvesterabend ist also nicht erfasst. Virlo zeigte für TikTok weiter den Stand vom 29.12., 5 Uhr, für Instagram Reels den vom 28.12. Yotrends (USA) und Ignix (Deutschland) wurden nicht erreicht, deutsche Messwerte fehlen daher. Vom 31.12. mittags gibt es keinen Eintrag und am 30.12. fehlten die Shorts-Zahlen, die Richtung bei Shorts vergleicht deshalb mit dem 29.12., 23:45 Uhr. "Neu" heißt: bei uns zum ersten Mal notiert.
+
+**Trends**
+1. **"Wie funktioniert das?" und "Wie baut man das?"** (steigend): Platz 1 zeigt in einfachen Animationen den Weg zum Staudamm (32,9 Mio. Aufrufe, +19,5 Mio. an einem Tag), ein Brunnen in der Wüste kommt auf 8,2 Mio. (+4,2 Mio.); die Piloten-Schlafplätze vom 29.12. sind dagegen von +14,4 auf +2,6 Mio. am Tag gefallen. [Shortstrends, 31.12.](https://shortstrends.com/)
+2. **Geschichte als Erklärfilm** (stabil): Fischfallen, die sich mit der Flut füllten (21 Mio., +7,6 Mio.), und die Entwicklung des Fahrrads (7,6 Mio., +5,1 Mio.) lösen Kriegsschiffe und Fallen ab, also freundlichere Themen. [Shortstrends, 31.12.](https://shortstrends.com/)
+3. **"Was wäre, wenn?" und Riesenvergleiche** (neu): Ein Loch in der Raumstation (21,9 Mio., +6,4 Mio.) und eine Million Menschen in einem einzigen Haus (9,8 Mio., +5,8 Mio.). [Shortstrends, 31.12.](https://shortstrends.com/)
+4. **Basteln mit Aha-Effekt** (neu): Aus leeren Küchenrollen wird eine Roboterhand (8,1 Mio., +4,9 Mio.). [Shortstrends, 31.12.](https://shortstrends.com/)
+5. **Gemütlichkeit bei Sturm** (neu bei uns): Hausarbeit, warmer Tee und eine kleine gute Tat, 20,4 Mio. (+6,7 Mio.), nur einen Platz gefallen. [Shortstrends, 31.12.](https://shortstrends.com/)
+6. **Rätsel zum Mitdenken** (fallend): Der Teppich mit einem Schnitt steht bei 19,9 Mio., der Tageszuwachs sank von 8,6 auf 3,4 Mio. [Shortstrends, 31.12.](https://shortstrends.com/)
+7. **Lautlos essen** (neu bei uns, Instagram Reels): Möglichst ohne Geräusch kauen, 34 Creator in 7 Tagen, also noch klein. [Virlo, 28.12.](https://virlo.ai/instagram-trends)
+8. **Jahresrückblick und "Was wünschst du dir für 2027?"** (kein neuer Messwert, Anlass endet heute): Zuletzt 96 und 215 Creator; ab morgen nicht mehr aufspringen. [Virlo, 29.12.](https://virlo.ai/trends)
+
+**Nebenbei:** Shorts mit 30 bis 60 Sekunden haben jetzt im Schnitt die meisten Aufrufe (19,9 Mio. bei 17 Videos), die mit 1 bis 2 Minuten liegen bei 11,1 Mio. (24 Videos); am 29.12. lagen beide noch nah beieinander. Der größte Virlo-Trend hängt weiter an einer Anime-Figur und ist für uns tabu. Anlässe laut Kalender: Neujahr, sonnennächster Punkt der Erde um den 3.1. (genaues Datum prüfen), Heilige Drei Könige am 6.1.
+
+**Videoideen für morgen (Freitag, 1.1.2027)** (Beide Termine sind laut THEMEN.md frei. Sachaussagen sind noch nicht an Quellen geprüft, das gehört vor den Bau.)
+1. **"In deinen Fingern steckt fast kein Muskel. Fühl nach!"**: Selbsttest als 2D-Film. Eine Hand auf den Unterarm legen, mit den Fingern der anderen Hand wackeln: Es bewegt sich im Arm. Auflösung im Schnittbild: Die Muskeln sitzen vor allem im Unterarm und in der Handfläche und ziehen über Sehnen an den Fingern, wie Fäden an einer Pappröhre. Eigene Gestaltung, die Roboterhand nicht nachbauen, nichts über Gesundheit sagen. Frage: "Hast du es gespürt?" (Trends 1 und 4)
+2. **"Passt ganz Deutschland in ein einziges Haus?"**: Riesenvergleich mit laufendem Zähler. Rund 84 Mio. Menschen, 4 pro Quadratmeter im Stehen: Bei 100 Stockwerken reicht ein Haus von etwa 460 mal 460 Metern (nachgerechnet, ohne Treppen und Aufzüge). Zugabe: Die ganze Menschheit, rund 8,3 Mrd., bräuchte so etwa 2.075 Quadratkilometer, weniger als das Saarland mit rund 2.570. Frage: "Neben wem würdest du stehen?" (Trend 3)
+3. **"Ich bin die 6 aus 2026 und habe seit heute frei"**: Eine gezeichnete Ziffer mit Koffer erzählt in der Ich-Form. Um Mitternacht übernimmt die 7, die 6 will in den Urlaub, aber jedes Mal, wenn jemand aus Gewohnheit "2026" schreibt, wird sie zurückgezerrt. Ende: Die 7 schickt ihr eine Postkarte, darauf steht das falsche Jahr. Frage: "Wann schreibst du zum ersten Mal das falsche Jahr?" (Anlass Neujahr)
+
 ## 2026-12-30, 23:45 Uhr
 
 Dünne Datenlage: Frisch vom 30.12. ist nur Yotrends (USA, Stand 14 Uhr deutscher Zeit). Virlo (weltweit) lieferte noch denselben Stand vom 29.12., 5 Uhr, wie bei der letzten Prüfung. Shortstrends und Ignix (Deutschland) wurden nicht erreicht, es fehlen also neue Zahlen für YouTube Shorts und deutsche Messwerte; auch für Instagram Reels fand sich nichts Frisches. Vom 30.12. mittags gibt es keinen Eintrag, die Richtung vergleicht daher mit dem 29.12., 23:45 Uhr. "Neu" heißt: bei uns zum ersten Mal notiert.
