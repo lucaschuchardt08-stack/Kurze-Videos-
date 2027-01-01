@@ -2,6 +2,26 @@
 
 Wird alle 12 Stunden geprüft (etwa 11:45 und 23:45 Uhr). Neueste Prüfung oben, höchstens 14 Einträge.
 
+## 2027-01-01, 23:45 Uhr
+
+Dünne Datenlage: Frisch ist nur die Wochenliste von New Engen (englischsprachig, Instagram Reels mit Hinweisen auf TikTok, aktualisiert am 1.1.2027). Sie nennt kaum Zahlen, und "steigend" ist dort eine Einschätzung, keine Messung. Shortstrends lieferte dieselben Plätze und Zahlen wie am 31.12., Virlo weiter den Stand vom 29.12.; Yotrends und Ignix (Deutschland) wurden aus Platz im Suchbudget nicht abgerufen. Neue Shorts-Zahlen und deutsche Messwerte fehlen also. Vom 1.1. mittags gibt es keinen Eintrag, die Richtung vergleicht daher mit dem 31.12., 23:45 Uhr, und älteren Einträgen. "Neu" heißt: bei uns zum ersten Mal notiert.
+
+**Trends**
+1. **"Mach dem Stoffaffen die Pose nach"** (neu, laut Quelle steigend): Ein Stofftier wird geworfen, und die Gruppe macht die Haltung nach, in der es landet; täglich neue Versionen auf Instagram. [New Engen, 1.1.](https://newengen.com/insights/instagram-trends/)
+2. **Ehrliche Abwesenheitsnotiz** (neu, laut Quelle steigend): Eine übertrieben offene "Ich bin nicht da"-Nachricht als Grafik oder Bilderfolge, über die Feiertage groß geworden. [New Engen, 1.1.](https://newengen.com/insights/instagram-trends/)
+3. **"Eine Studie, die ich mir gerade ausgedacht habe"** (neu, laut Quelle steigend): Eine offensichtlich erfundene Statistik als Witz. Für uns nur, wenn klar gesagt wird, was erfunden ist. [New Engen, 1.1.](https://newengen.com/insights/instagram-trends/)
+4. **Foto im Foto** (neu, Richtung offen): Bilder stecken ineinander, und die Kamera zoomt in Schleife hindurch; über 28.000 Reels. [New Engen, 1.1.](https://newengen.com/insights/instagram-trends/)
+5. **"Wir verlieren zusammen unsere Babygesichter"** (neu bei uns, widersprüchlich): Dieselben zwei Menschen über die Jahre, über 28.000 Reels und laut New Engen Platz 2 auf TikTok; Virlo maß am 29.12. dagegen -74 %. [New Engen, 1.1.](https://newengen.com/insights/instagram-trends/), [Virlo, 29.12.](https://virlo.ai/trends)
+6. **"Huss huss", einer konzentriert, alle anderen abgelenkt** (widersprüchlich): Am 23.12. mit -84 % abgeschrieben, jetzt nennt New Engen es wieder einen der Top-Trends der Woche. [New Engen, 1.1.](https://newengen.com/insights/instagram-trends/)
+7. **"Das lasse ich 2026 zurück" und Jahresziele gegen Wirklichkeit** (laut unserer Einschätzung fallend): Steht noch in der Liste, der Anlass ist aber vorbei, und wir hatten das Thema am 25.12. [New Engen, 1.1.](https://newengen.com/insights/instagram-trends/)
+
+**Nebenbei:** Erklärfilme ("Wie funktioniert das?", Geschichte, "Was wäre, wenn?") führten die letzte verfügbare Shorts-Liste an, dafür gibt es heute keinen neuen Messwert. "I'm With You" in Zeitlupe kommt auf über 75.000 Reels, ist bei uns aber seit Tagen als fallend notiert. Die Lieder aus der Liste sind geschützt, also immer eigenen Klang nehmen. Anlässe laut Kalender: Montag, 4.1., für viele der erste Arbeitstag, Heilige Drei Könige am 6.1., sonnennächster Punkt der Erde um den 3.1. (genauen Zeitpunkt prüfen).
+
+**Videoideen für morgen (Samstag, 2.1.2027)** (Beide Termine sind laut THEMEN.md frei. Sachaussagen sind noch nicht an Quellen geprüft, das gehört vor den Bau.)
+1. **"Zwei Fakten stimmen, einen glauben nur alle. Welcher ist falsch?"**: Ratespiel als 2D-Film mit drei Karten und drei Sekunden Bedenkzeit. Wombats machen würfelförmige Haufen (stimmt), Kühe haben Lieblingskühe und sind mit ihnen entspannter (stimmt), Goldfische vergessen alles nach drei Sekunden (falsch, sie merken sich Dinge viel länger). Der falsche Fakt bekommt am Ende groß einen Stempel, damit nichts Falsches hängen bleibt. Frage: "Auf welchen bist du reingefallen?" (Trend 3)
+2. **"Die Socke fällt. Mach ihre Pose nach!"**: Mitmachspiel in drei Stufen mit eigener gezeichneter Socke und eigenem Klang. Sie plumpst vom Wäscheständer, bleibt in einer Haltung liegen, ein Zähler läuft drei Sekunden. Nur leichte Posen, die auch im Sitzen gehen: ein Arm hoch, Kopf schief, beide Arme verknotet. Ende: Sie landet als platter Haufen, und der Erzähler sagt: "Die kannst du schon." Frage: "Welche Pose war deine beste?" Kein Stoffaffe, kein Lied aus dem Vorbild. (Trend 1)
+3. **"Die Abwesenheitsnotiz deines Weckers"**: Gezeichnete Alltagsdinge lesen ihre ehrlichen Notizen vor. Wecker: "Ich bin bis Montag nicht erreichbar. Danach leider sehr." Brotdose: "Ich habe Urlaub. Bitte nicht öffnen, hier wohnt noch etwas von 2026." Kaffeemaschine: "Ich war nie weg. Ich brauche Urlaub." Ende: Der Wecker stellt sich selbst auf Schlummern. Frage: "Was steht in deiner Notiz?" (Trend 2, Anlass 4.1.)
+
 ## 2026-12-31, 23:45 Uhr
 
 Frisch ist nur Shortstrends (YouTube Shorts, weltweit): abgerufen am 31.12. um 13:45 Uhr deutscher Zeit, laut Seite "vor 4 Stunden aktualisiert", sichtbar nur Platz 1 bis 16 von 50. Der Silvesterabend ist also nicht erfasst. Virlo zeigte für TikTok weiter den Stand vom 29.12., 5 Uhr, für Instagram Reels den vom 28.12. Yotrends (USA) und Ignix (Deutschland) wurden nicht erreicht, deutsche Messwerte fehlen daher. Vom 31.12. mittags gibt es keinen Eintrag und am 30.12. fehlten die Shorts-Zahlen, die Richtung bei Shorts vergleicht deshalb mit dem 29.12., 23:45 Uhr. "Neu" heißt: bei uns zum ersten Mal notiert.
@@ -231,22 +251,3 @@ Die Richtung vergleicht mit den Prüfungen davor; "neu" heißt: bei uns zum erst
 5. **Aufbau-Cartoon: billig anfangen, Problem, Lösung, Ausbau** (neu seit 17.12.). [ppl.studio](https://ppl.studio/viral-formats)
 6. **"Boom Clap" mit Konfetti auf den Takt** (steigend, +62 %), passt als Bildidee zu Silvester. [Trendseite, 23.12.](https://maketrendai.com/tiktok-trends/2026-12-23)
 7. **"Huss huss"** (fallend, -84 %), nicht mehr aufspringen. [Trendseite, 23.12.](https://maketrendai.com/tiktok-trends/2026-12-23)
-
-## 2026-12-23, 23:45 Uhr
-
-Erste Prüfung mit Eintrag, daher gibt es noch keinen eigenen Vergleichswert. Die Richtung stammt aus den Wochenzahlen der Quellen; "offen" heißt: Quelle nennt keine Richtung. Die Quellen messen überwiegend international, nur die Hashtags in Punkt 7 sind aus Deutschland.
-
-**Trends**
-1. **"Ich hab dieses Jahr kaum was geschafft"** (steigend): Pro Monat ein Alltagsclip, der zeigt, dass doch viel los war; rund 303.000 Reels nach 274.000 in der Vorwoche, läuft bis 31.12. Als Thema schon mit unserem ersten Video bedient. [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends)
-2. **"Das lassen wir 2026 zurück"** (offen, neu seit 18.12.): Titel im Bild, dann 3 bis 5 kurze Punkte und am Ende ein Witz oder eine Frage; braucht keinen bestimmten Ton. [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends)
-3. **"Wo ist dein ganzes Geld hin?"** (steigend): Lustige Clips über eigene Ausgaben; rund 11.000 Reels nach 9.000 in der Vorwoche. [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends)
-4. **Silvester-Verwandlung** (offen, Anlass 31.12.): Gleicher Bildausschnitt und gleiche Geste, ein Schnitt vom Alltag zum Party-Look. [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends), [New Engen, 4.12.](https://newengen.com/insights/new-years-tiktok-instagram-trends/)
-5. **"Huss huss", alle abgelenkt, einer konzentriert** (offen, sehr groß): Sprechchor über Clips von Leuten, die durchziehen, während andere Quatsch machen; 622.600 TikTok-Videos. [The Influencer Program, 22.12.](https://theinfluencerprogram.com/news/tiktok-trends/)
-6. **Weihnachtsformate wie "Brief an den Weihnachtsmann"** (enden am 24./25.12.): Das verwandte "Please stop asking Santa" stieg zuletzt noch von 565.000 auf 615.000 Reels, ist nach den Feiertagen aber vorbei. [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends), [The Influencer Program, 22.12.](https://theinfluencerprogram.com/news/tiktok-trends/)
-7. **Hashtags in Deutschland** (offen): In den letzten 7 Tagen vorn sind unter anderem #avengersdoomsday (119,8 Mio. Aufrufe, geschützte Marke, für uns tabu), #cleaning (23,8 Mio.) und #ferien (13,2 Mio.). [Ignix, 23.12.](https://ignix.social/de/trends/tiktok)
-8. **"I'm With You" in Zeitlupe** (fallend): Ruhige Person im Chaos; nur noch 122 neue Creator in 7 Tagen nach 165, nicht mehr aufspringen. [Chatfuel, 22.12.](https://chatfuel.com/blog/instagram-reels-trends)
-
-**Videoideen für morgen (Heiligabend, 24.12.)**
-1. **"So viel Zeit hat der Weihnachtsmann für dich"**: Rechenvideo mit Zähler. Bei rund 41 Mio. Haushalten in Deutschland und 10 Stunden Nacht wären das etwa 1.140 Haushalte pro Sekunde, also unter einer Tausendstelsekunde für jeden. Am Ende: "Was schaffst du in der Zeit?" Haushaltszahl vor dem Bau nachprüfen, Weihnachtsmann nur als eigene, schlichte Figur. (Trend 6)
-2. **"Das lassen wir 2026 zurück"**: Fünf Alltagsdinge fallen als gezeichnete Gegenstände in einen Karton, etwa 47 offene Browser-Tabs, "Wir müssen uns mal treffen" und die Kiste mit alten Ladekabeln. Der Karton platzt am Ende: "Die Kabel behalten wir doch, oder?" (Trend 2)
-3. **"Heiligabend, 16 Uhr gegen 22 Uhr"**: Dasselbe gezeichnete Wohnzimmer, ein harter Schnitt pro Paar: Baum gerade und Baum schief, Geschenke ordentlich und Papierberg, "Ich esse nur wenig" und leere Plätzchendose. Frage: "Welche Uhrzeit bist du?" (Trend 4)
