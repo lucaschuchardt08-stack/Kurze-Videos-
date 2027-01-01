@@ -13,3 +13,4 @@ Bauweise seit 28.12.2026: 2D-Stil wie auf dem deutschen Kanal, `bash werkzeuge/2
 | 2026-12-30 | 7 PM ET | Earth is closest to the Sun this Saturday. Why is it winter? | QBrOMQzDx6w |
 | 2026-12-31 | 2 PM ET | Why is everyone eating 12 grapes under a table? | IIm5uhpBz3E |
 | 2026-12-31 | 7 PM ET | Why does New Year's midnight take 26 hours? | 1bjEzHETI6w |
+| 2027-01-01 | 2 PM ET | Your old 1999 calendar works again today. Why? | PQjdOPCzM80 |
